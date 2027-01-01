@@ -464,10 +464,13 @@
     </div>
   </section>
 
-  <footer class="rise d8">Hecho con la estética Kurzgesagt · Paleta Nebula Índigo · 2026</footer>
+  <footer class="rise d8">Hecho con la estética Kurzgesagt · Paleta Nebula Índigo<span id="current-year"></span></footer>
 </div>
 
 <script>
+  // Año actual del pie de página
+  document.getElementById('current-year').textContent = ` · ${new Date().getFullYear()}`;
+
   // Pestañas
   document.querySelectorAll('.tab').forEach(t=>{
     t.addEventListener('click',()=>{
